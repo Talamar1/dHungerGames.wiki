@@ -9,6 +9,8 @@
 * Game end mechanic
 * Game stats recording - flags or SQL or settable option
 * Spectator mode
+* Kits
+* Sponsorship
 
 ## Documentation
 * Cleanup main "/dhg help" command
