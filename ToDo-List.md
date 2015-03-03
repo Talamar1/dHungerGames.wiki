@@ -1,9 +1,8 @@
 #ToDo List
 
 ## Mechanics
-* Timer to start game while players join
-* Countdown to launch game, typically 10 seconds but settable via "/dhg set" command
 * Lightning mechanic timer
+* inventory management, take away inventory when join, return inventory when done
 * Last 2 players mechanic
 * Chest stock mechanic
 * Chest restock mechanic and timer
