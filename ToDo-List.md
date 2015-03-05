@@ -9,6 +9,8 @@
 * Spectator mode
 * Kits
 * Sponsorship
+* Need to fix server shutdown (clear out games) and recovery on crashed server
+* player quit might need patched, seen lots of errors on that one
 
 ## Documentation
 * Cleanup main "/dhg help" command
