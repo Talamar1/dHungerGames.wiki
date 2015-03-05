@@ -3,9 +3,10 @@
 ## Mechanics
 * Lightning mechanic timer
 * Last 2 players mechanic
-* Chest stock mechanic
 * Chest restock mechanic and timer
 * Game stats recording - flags or SQL or settable option
+* need to add on block fade, burns, builds, forms, grows   
+* falling blocks will suck, deal with that long time from now 
 * Spectator mode
 * Kits
 * Sponsorship
