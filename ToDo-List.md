@@ -1,7 +1,6 @@
 #ToDo List
 
 ## Mechanics
-* Lightning mechanic timer
 * Last 2 players mechanic
 * Chest restock mechanic and timer
 * Game stats recording - flags or SQL or settable option
