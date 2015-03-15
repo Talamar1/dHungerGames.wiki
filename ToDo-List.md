@@ -8,6 +8,7 @@
 * falling blocks will suck, deal with that long time from now 
 * Spectator mode
 * Kits
+* Need to add no spawn flag for arena areas
 * Sponsorship
 * Need to fix server shutdown (clear out games) and recovery on crashed server
 * player quit might need patched, seen lots of errors on that one
