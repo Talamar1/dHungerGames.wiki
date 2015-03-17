@@ -5,6 +5,7 @@
 - [ ] Chest restock mechanic and timer
 - [ ] Game stats recording - flags or SQL or settable option
 - [ ] Need to add on block fade
+- [ ] Need to add default save file and default parameters
 - [x] Need to add on block burns
 - [ ] Need to add on block builds
 - [ ] Need to add on block forms
