@@ -1,11 +1,11 @@
 #ToDo List
 
 ## Mechanics
-- [ ] Last 2 players mechanic
-- [ ] Chest restock mechanic and timer
+- [x] Last 2 players mechanic
+- [x] Chest restock mechanic and timer
 - [ ] Game stats recording - flags or SQL or settable option
 - [ ] Need to add on block fade
-- [ ] Need to add default save file and default parameters
+- [x] Need to add default save file and default parameters
 - [x] Need to add on block burns
 - [ ] Need to add on block builds
 - [ ] Need to add on block forms
@@ -16,7 +16,7 @@
 - [ ] Rename arenas function after yaml rename is created
 - [ ] Sponsorship
 - [x] Need to fix server shutdown (clear out games) and recovery on crashed server
-- [ ] player quit might need patched, seen lots of errors on that one
+- [x] player quit might need patched, seen lots of errors on that one
 
 ## Documentation
 - [ ] * Cleanup main "/dhg help" command
