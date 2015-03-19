@@ -1,43 +1,51 @@
 # Commands
 
 ## Admin Commands
-/dhg create    - 
+/dhg create <arena name>
 
-/dhg save      -
+/dhg save
 
-/dhg delete    -
+/dhg delete <arena name>
 
-/dhg spawn     -
+/dhg spawn [add]/[del <id>]/[list]/[show]
 
-/dhg breakab   -
+/dhg breakable [add <value|...>]/[del <value|...>]/[list]/[clear]
 
-/dhg set       -
+/dhg placeable [add <value|...>]/[del <value|...>]/[list]/[clear]
 
-/dhg board     -
+/dhg tier1 [add <value|...>]/[del <value|...>]/[list]/[clear]
 
-/dhg lock      -
+/dhg tier2 [add <value|...>]/[del <value|...>]/[list]/[clear]
 
-/dhg unlock    -
+/dhg set <setting> <value>
 
-/dhg disable   -
+/dhg board [add]/[del]
 
-/dhg enable    -
+/dhg lock <arena name>
 
-/dhg start     -
+/dhg unlock <arena name>
 
-/dhg stop      -
+/dhg disable <arena name>
 
-/dhg quit      -
+/dhg enable <arena name>
 
-/dhg select    -
+/dhg start <arena name>
 
-/dhg resize    -
+/dhg stop <arena name>
 
-/dhg list      -
+/dhg select <arena name>
 
-/dhg reload    -
+/dhg resize
+
+/dhg reload
+
+/dhg clear
+
+/dhg reset_default
 
 ## Player Commands
+/dhg list                  - List all the arenas
+
 /dhg join [arena name]     - Join an arena game, used instead of clicking on sign
 
 /dhg quit                  - Quit a game you are in or spectating
