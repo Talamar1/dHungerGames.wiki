@@ -2,6 +2,7 @@
 
 ## Mechanics
 - [ ] Game stats recording - flags or SQL or settable option
+- [ ] Final Death Match mode
 - [ ] Spectator mode
 - [ ] Kits
 - [x] Need to add no spawn flag for arena areas
