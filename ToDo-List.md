@@ -4,8 +4,8 @@
 - [ ] Game stats recording - flags or SQL or settable option
 - [ ] Spectator mode
 - [ ] Kits
-- [ ] Need to add no spawn flag for arena areas
-- [ ] Rename arenas function after yaml rename is created
+- [x] Need to add no spawn flag for arena areas
+- [x] Rename arenas function 
 - [ ] Sponsorship
 - [x] Last 2 players mechanic
 - [x] Chest restock mechanic and timer
